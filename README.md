@@ -1,13 +1,12 @@
 # SiteFlow AI
 
-I'm building SiteFlow AI for my student portfolio. I wanted a project where I could follow a piece of data from the first form all the way to a task on a dashboard.
+A site engineer finds two boxes of spare tiles blocking a storage closet. They can write a quick note on the walkthrough, but someone still needs to review the finding, move the boxes, and record when the job is done. I built SiteFlow AI to follow that handoff from the first note to the finished task.
 
-Here's the example I'm building around. An engineer writes that two boxes of spare tiles are blocking a storage closet. The app should draft a report from that note.
-Once the engineer checks the draft and approves the finding, they can assign someone to move the boxes. I'm starting with typed notes. Photos and voice notes can come later.
+## Try a walkthrough
 
-## What works so far
+Sign in and open **Maple Court Renovation**. The **Level 2 walkthrough** has a sample report, issue, and task you can inspect. To try the whole flow, choose **New report** and enter a made-up site note. Review the draft, approve a finding, assign the follow-up to yourself, and mark it done.
 
-Sign in and open **Maple Court Renovation**. **Level 2 walkthrough** is already there if you want to see a report, issue, and task. Use **New report** to start one yourself. I tested Gemini drafts with a synthetic note, PNG, and WAV. From the text draft, I approved a finding, assigned the follow-up to myself, and marked it done. I also tried the manual draft and reject-and-reopen paths.
+I tested that sequence with a Gemini text draft. I also tried generating drafts from a sample PNG and WAV, creating a draft manually, and reopening a rejected finding.
 
 ## Local setup
 
