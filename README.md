@@ -1,12 +1,20 @@
 # SiteFlow AI
 
-A site engineer finds two boxes of spare tiles blocking a storage closet. They can write a quick note on the walkthrough, but someone still needs to review the finding, move the boxes, and record when the job is done. I built SiteFlow AI to follow that handoff from the first note to the finished task.
+## The problem
+
+During a site walkthrough, an engineer spots two boxes of spare tiles blocking a storage closet. A quick note records what they saw. Someone still needs to check the finding, assign the follow-up, and record when the boxes have been moved.
+
+## What I built
+
+I built SiteFlow AI as a side project to see that handoff through. An engineer can add a note, photo, or voice recording and use Gemini to draft a report. They can edit the draft before approving a finding and assigning a task. The assignee can mark it done in the same project.
+
+## What I tested
+
+Using made-up site data, I took a text note all the way from a Gemini draft to a completed task. I also generated a report from a sample PNG and transcribed a WAV to draft a report from the recording. I checked that I could create a draft without Gemini and reopen a report after rejecting it.
 
 ## Try a walkthrough
 
 Sign in and open **Maple Court Renovation**. The **Level 2 walkthrough** has a sample report, issue, and task you can inspect. To try the whole flow, choose **New report** and enter a made-up site note. Review the draft, approve a finding, assign the follow-up to yourself, and mark it done.
-
-I tested that sequence with a Gemini text draft. I also tried generating drafts from a sample PNG and WAV, creating a draft manually, and reopening a rejected finding.
 
 ## Local setup
 
